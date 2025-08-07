@@ -1,0 +1,35 @@
+.chunk{
+    display: flex;
+    gap: 12px;
+    flex-direction: row;
+    padding: 8px;
+    background: rgba(79, 209, 197, 0.1);
+    border-radius: 12px;
+    border: 1px solid rgba(79, 209, 197, 0.3);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.chunk_holder{
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    transition: all 0.3s ease;
+}
+.chunk_holder:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+.sorter-label {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #4fd1c5;
+  background: linear-gradient(135deg, #2d2d3f 0%, #1e1e2f 100%);
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-top: 12px;
+  display: inline-block;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(79, 209, 197, 0.3);
+}
